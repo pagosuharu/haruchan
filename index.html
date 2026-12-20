@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ハルちゃんねる">
+<meta name="theme-color" content="#ccffcc">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>ハルちゃんねる</title>
+
+<script>
+/* ==================================================================
+   ★★★ ここから「データ」 ★★★
+   ここは じゆうに かきかえて OK です。
+   （いちばん したの「しくみ」は さわらなくて だいじょうぶ）
+   ================================================================== */
+
+/* ---------- けいじばん ---------- */
+const BOARD = {
+  namae: "ハルちゃんねる",   // サイトの なまえ
+  ita: "ハル板",             // いたの なまえ
+  setsumei: "AI住人がレスしてくれる、自分専用の掲示板",
+  nanashi: "名無しさん",     // なまえを かかなかった ときの なまえ
+  saidai_res: 1000,          // 1つの スレに かける レスの かず
+};
+
+/* ---------- AI じゅうにん の うごき ---------- */
+const AI_SETTEI = {
+  jidou_res: true,        // じぶんが かきこんだら AIが じどうで レスする（さいしょの せってい）
+  res_kazu: [1, 3],       // 1かいに AIが かく レスの かず [すくない, おおい]
+  sure_tate_res: [2, 4],  // スレを たてた ときの AIの レスの かず
+  anchor: 0.7,            // 「>>ばんごう」を つける かくりつ（0〜1）
+  matsu: [1, 3],          // つぎの レスまで まつ びょうすう [みじかい, ながい]
+  yomu_res: 6,            // AIが よむ さいきんの レスの かず
+  yomu_moji: 600,         // AIが よむ もじの ごうけい（おおきいと おもくなる・あふれやすい）
+  max_moji: 90,           // 1レスの いちばん ながい もじすう
+  max_gyou: 3,            // 1レスの いちばん おおい ぎょうすう
+  kaomoji: 0.1,           // かおもじを つける かくりつ（0〜1）
+  temperature: 0.85,      // でたらめさ（たかいほど むちゃくちゃに なる）
+  top_p: 0.92,
+  max_tokens: 90,         // AIが いちどに かく ながさの じょうげん
+  frequency_penalty: 0.4, // おなじ ことばを くりかえさない つよさ
+  presence_penalty: 0.3,
+  context: 1024,          // AIの きおくの おおきさ（ちいさいほど かるい）
+  cache: "cache",         // ダウンロードの ほぞんさき。うまく いかない ときは "indexeddb" に してみる
+  webllm_url: "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm",
+};
+
+/* ---------- AIの あたま（モデル）----------
+   うえに あるものが さいしょに えらばれます。
+   namae: ひょうじする なまえ   id: モデルの ID   dl: ダウンロードの おおきさ   memo: ひとこと
+   nothink: かんがえごとモード を きる（Qwen3 よう）   system_nashi: システムの ぶんしょうが つかえない モデル
+   hf / lib_kari: ふつうの リストに ない モデルを つかう ときの せってい                                     */
+const MODELS = [
+  {
+    namae: "かるい：Qwen3 0.6B（おすすめ）",
+    id: "Qwen3-0.6B-q4f16_1-MLC",
+    id_f32: "Qwen3-0.6B-q4f32_1-MLC",
+    dl: "約350MB",
+    memo: "iPhone向け。はやいけど、日本語はたまにヘン",
+    nothink: true,
+  },
+  {
+    namae: "いちばんかるい：Qwen2.5 0.5B",
+    id: "Qwen2.5-0.5B-Instruct-q4f16_1-MLC",
+    id_f32: "Qwen2.5-0.5B-Instruct-q4f32_1-MLC",
+    dl: "約300MB",
+    memo: "古めのiPhone向け。そのぶん おバカ",
+  },
+  {
+    // Sakana AI の にほんご モデル（けんきゅう・こじん よう）
+    namae: "日本語つよめ：TinySwallow 1.5B",
+    id: "TinySwallow-1.5B-Instruct-q4f32_1-MLC",
+    hf: "https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-q4f32_1-MLC",
+    lib_kari: "Qwen2.5-1.5B-Instruct-q4f32_1-MLC",
+    dl: "約1GB",
+    memo: "日本語が上手。新しめのiPhone向け（重い）",
+  },
+  {
+    namae: "かしこめ：Qwen3 1.7B",
+    id: "Qwen3-1.7B-q4f16_1-MLC",
+    id_f32: "Qwen3-1.7B-q4f32_1-MLC",
+    dl: "約1GB",
+    memo: "新しめのiPhone向け（重い）",
+    nothink: true,
+  },
+  {
+    namae: "PC向け：Gemma 2 2B 日本語版",
+    id: "gemma-2-2b-jpn-it-q4f16_1-MLC",
+    id_f32: "gemma-2-2b-jpn-it-q4f32_1-MLC",
+    dl: "約1.5GB",
+    memo: "日本語◎。iPhoneだと たぶん落ちる",
+    system_nashi: true,
+  },
+];
+
+/* ---------- AI じゅうにん たち ----------
+   namae: なまえ（からっぽ なら 名無し）   seikaku: せいかく   kuchou: くちょうの れい
+   deru: でやすさ（おおきいほど よく でる）   sage: sage を つける かくりつ   matsubi: IDの さいごの もじ */
+const JUUNIN = [
+  { namae: "", seikaku: "ノリがよくて、なんでもすぐ乗っかる", kuchou: "「草」「それな」「〜ｗｗｗ」", deru: 3, sage: 0.1, matsubi: "0" },
+  { namae: "", seikaku: "冷静にツッコミを入れる", kuchou: "「いや〜だろ」「なんでやねん」", deru: 2, sage: 0.3, matsubi: "a" },
+  { namae: "", seikaku: "口は悪いけど、なんだかんだ優しくて励ましてくれる", kuchou: "「〜だぞ」「えらい」「無理すんな」", deru: 2, sage: 0.2, matsubi: "d" },
+  { namae: "", seikaku: "すぐ自分の話をはじめる", kuchou: "「俺も〜したわ」「うちの〜はさ」", deru: 2, sage: 0.2, matsubi: "M" },
+  { namae: "", seikaku: "質問ばっかりする", kuchou: "「〜なん？」「くわしく」", deru: 2, sage: 0.1, matsubi: "0" },
+  { namae: "", seikaku: "ちょっとひねくれてるけど、根はいい奴", kuchou: "「はいはい」「〜とか草」「知らんけど」", deru: 1, sage: 0.4, matsubi: "r" },
+  { namae: "", seikaku: "昔話をしたがる古参", kuchou: "「昔は〜だった」「懐かしいな」", deru: 1, sage: 0.5, matsubi: "O" },
+  { namae: "物知りおじさん ◆Mame/0ji3", seikaku: "豆知識を言いたがる物知りのコテハン", kuchou: "「ちなみに〜」「〜らしいぞ」", deru: 1, sage: 0, matsubi: "0" },
+];
+
+/* ---------- AIへの おてほん ----------
+   AIは これを まねして かきます。ふやすと ふんいきが かわるよ（ふやしすぎると おそくなる）
+   sure: スレタイ   res: それまでの レス（1から じゅんばん）   ban: どのレスに へんじするか   kotae: おてほんの へんじ */
+const OTEHON = [
+  { sure: "今日の晩飯なににした？", res: ["カレー作った"], ban: 1, kotae: "ええやん\n何カレー？" },
+  { sure: "仕事おわった", res: ["やっと帰れる", "おつかれ", "明日も仕事だけどな"], ban: 3, kotae: "それは言うなｗ" },
+  { sure: "眠れない", res: ["明日早いのに全然眠れん"], ban: 1, kotae: "スマホ置いて目閉じとけ\nそのうち寝てるから" },
+];
+
+/* ---------- たまに つける かおもじ ---------- */
+const KAOMOJI = ["(´・ω・`)", "( ´∀｀)", "(ﾟДﾟ)", "(´；ω；`)", "( ﾟ∀ﾟ)", "(ヽ´ω`)", "(｀・ω・´)", "( ˘ω˘ )", "(*´ω｀*)"];
+
+/* ---------- さいしょの スレ（けいじばんが からっぽの とき）---------- */
+const HAJIME_NO_SURE = {
+  title: "【祝】ハルちゃんねる開設",
+  honbun: "ここは自分専用の掲示板です。\n書き込むと、AI住人がレスしてくれます。\n\n・上の「🤖」をタップするとAI住人が起きます（最初だけダウンロードあり）\n・AI住人はこの端末の中で動いているので、利用料金はかかりません\n・>>1 みたいなアンカーも使えます（番号をタップすると本文に入ります）",
+};
+
+/* ==================================================================
+   ★★★ データは ここまで ★★★
+   ================================================================== */
+</script>
+
+<style>
+:root{
+  --haikei:#efefef; --moji:#000; --aka:#ff0000; --midori:#008000; --ao:#0000ee;
+  --usui:#666; --waku:#bbb; --obi:#ccffcc;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--haikei);color:var(--moji);
+  font-family:"MS PGothic","IPAMonaPGothic","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+  font-size:15px;line-height:1.6;word-break:break-word;overflow-wrap:anywhere;
+  padding-bottom:calc(28px + env(safe-area-inset-bottom));
+}
+a{color:var(--ao);cursor:pointer}
+button{font-family:inherit}
+
+/* うえの おび */
+#obi{
+  position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:6px;
+  padding:calc(6px + env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left));
+  background:var(--obi);border-bottom:1px solid #9c9;
+}
+#logo{font-weight:bold;color:#000;text-decoration:none;font-size:16px;white-space:nowrap}
+.pill{border:1px solid #888;background:#fff;border-radius:999px;padding:5px 11px;font-size:13px;color:#000;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#aiPill{margin-left:auto;max-width:62vw}
+#aiPill.okita{background:#fff6c8;border-color:#c90}
+#aiPill.yobidashi{background:#e6efff;border-color:#69c}
+#aiPill.shippai,#aiPill.mitaiou{background:#ffe6e6;border-color:#c66}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;opacity:0;background:#36c;transition:width .3s,opacity .3s}
+
+main{padding:8px max(10px,env(safe-area-inset-right)) 0 max(10px,env(safe-area-inset-left))}
+.pankuzu{font-size:13px;margin:4px 0 8px}
+.ita-title{font-size:21px;font-weight:bold;text-align:center;margin:10px 0 2px}
+.ita-setsumei{text-align:center;font-size:12.5px;color:var(--usui);margin-bottom:10px}
+.chui{font-size:13px;color:#555;line-height:1.6}
+
+/* スレ いちらん */
+.ichiran{background:#fff;border:1px solid var(--waku);padding:4px 10px;margin-bottom:12px}
+.ichiran a{display:block;padding:9px 0;border-bottom:1px dotted #ccc;text-decoration:none}
+.ichiran a:last-child{border-bottom:none}
+.ichiran .kazu{color:var(--usui)}
+
+/* スレ */
+.sure-title{color:var(--aka);font-size:18px;font-weight:bold;margin:6px 0 12px;line-height:1.4}
+.res{margin:0 0 16px}
+.rh{font-size:13.5px}
+.rh .no{color:#000;text-decoration:underline dotted #999}
+.na{color:var(--midori);font-weight:bold}
+.na.ml{color:var(--ao)}
+.ml-moji{color:var(--usui);font-size:12px}
+.uid{color:#000;text-decoration:none}
+.rb{margin:3px 0 0 1.2em;white-space:pre-wrap}
+.anc{color:var(--ao);text-decoration:underline}
+.res.jibun{border-left:3px solid #8ab;padding-left:7px}
+.res.omae{border-left:3px solid #e55;padding-left:7px}
+.kakikomichu{color:var(--usui);font-size:13px;margin:0 0 10px;min-height:1em}
+.ten span{animation:tenmetsu 1.2s infinite}
+.ten span:nth-child(2){animation-delay:.2s}
+.ten span:nth-child(3){animation-delay:.4s}
+@keyframes tenmetsu{0%,100%{opacity:.15}50%{opacity:1}}
+@keyframes atarashii{from{background:#fff6b0}to{background:transparent}}
+.res.atarashii{animation:atarashii 2s ease-out}
+.sita-menu{font-size:13px;margin:6px 0 10px}
+.kiken,.btn.kiken{color:#c00}
+
+/* フォーム */
+.kakiwaku{background:#fff;border:1px solid var(--waku);padding:10px;margin:14px 0}
+.kakiwaku h3{margin:0 0 8px;font-size:15px}
+.kakiwaku input,.kakiwaku textarea{display:block;width:100%;font-size:16px;font-family:inherit;padding:8px;
+  border:1px solid #aaa;border-radius:4px;background:#fff;margin:0 0 6px;-webkit-appearance:none;appearance:none}
+.yoko{display:flex;gap:6px}
+.yoko > *{flex:1;min-width:0}
+.btn{font-size:16px;padding:9px 14px;border:1px solid #888;border-radius:6px;background:linear-gradient(#fff,#ddd);color:#000}
+.btn:active{background:#ccc}
+.btn.ookii{width:100%}
+.btn.chiisai{font-size:14px;padding:7px 10px;margin:2px 4px 6px 0}
+
+/* ポップアップ */
+.popup{position:absolute;left:0;top:0;z-index:60;background:#ffffe6;border:1px solid #997;box-shadow:2px 3px 10px rgba(0,0,0,.25);
+  padding:8px 10px;max-width:calc(100vw - 16px);max-height:55vh;overflow:auto;font-size:14px;-webkit-overflow-scrolling:touch}
+.popup .res{margin-bottom:8px}
+
+/* せってい */
+.settei section{background:#fff;border:1px solid var(--waku);padding:10px;margin:0 0 12px}
+.settei h3{margin:0 0 8px;font-size:15px}
+.model{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-bottom:1px dotted #ccc}
+.model input{margin-top:5px}
+.model .memo{font-size:12.5px;color:var(--usui)}
+.tag{display:inline-block;font-size:11px;background:#dfd;border:1px solid #9c9;border-radius:4px;padding:0 4px;margin-left:4px;font-weight:normal}
+.settei label.chk{display:block;padding:5px 0}
+.kakushi{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+#shinchaku{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));
+  background:#36c;color:#fff;border:none;border-radius:999px;padding:9px 18px;font-size:14px;display:none;z-index:40;
+  box-shadow:0 2px 8px rgba(0,0,0,.3)}
+#toast{position:fixed;left:50%;top:calc(58px + env(safe-area-inset-top));transform:translateX(-50%);background:rgba(0,0,0,.84);
+  color:#fff;padding:9px 14px;border-radius:8px;font-size:14px;z-index:80;display:none;width:max-content;max-width:90vw;text-align:center;white-space:pre-wrap;pointer-events:none}
+footer{text-align:center;font-size:12px;color:#888;margin:20px 0 0}
+</style>
+</head>
+<body>
+<header id="obi">
+  <a id="logo" href="#"></a>
+  <button id="aiPill" class="pill" type="button">🤖 AI住人：ねてる</button>
+  <a class="pill" href="#settei" aria-label="せってい">⚙</a>
+  <div id="bar"></div>
+</header>
+<main id="main"></main>
+<footer>ハルちゃんねる v0.1</footer>
+<button id="shinchaku" type="button"></button>
+<div id="toast"></div>
+
+<script>
+/* ==================================================================
+   ★★★ ここから「しくみ」 ★★★
+   ================================================================== */
+(() => {
+"use strict";
+
+/* ---------- べんりな どうぐ ---------- */
+const $ = (s, r) => (r || document).querySelector(s);
+const rand = (a, b) => a + Math.random() * (b - a);
+const randInt = (a, b) => Math.floor(rand(a, b + 1));
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+const nemu = (ms) => new Promise((r) => setTimeout(r, ms));
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const hankaku = (s) => String(s).replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
+const zenkaku = (s) => String(s).replace(/[0-9]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0xfee0));
+const errMoji = (e) => String((e && e.message) || e || "なぞの エラー");
+
+/* ---------- ほぞん ---------- */
+const KEY = "harucha_v1";
+const TOCHUU_KEY = "harucha_tochuu"; // AIが うごいている あいだ だけ たてる しるし（おちたかの チェック よう）
+let store = yomikomi();
+
+function yomikomi() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { s = null; }
+  return totonoeru(s && typeof s === "object" ? s : {});
+}
+function totonoeru(s) {
+  if (!Array.isArray(s.threads)) s.threads = [];
+  s.settei = Object.assign({
+    model: MODELS[0] ? MODELS[0].id : "",
+    jidou_res: AI_SETTEI.jidou_res,
+    okosu_jidou: true,
+    namae: "",
+    mail: "",
+  }, s.settei || {});
+  if (!MODELS.some((m) => m.id === s.settei.model) && MODELS[0]) s.settei.model = MODELS[0].id;
+  if (!Array.isArray(s.dl)) s.dl = [];
+  if (!s.tane) s.tane = Math.random().toString(36).slice(2, 10);
+  return s;
+}
+function hozon() {
+  try { localStorage.setItem(KEY, JSON.stringify(store)); }
+  catch (e) { toast("保存できませんでした（容量いっぱいかも）"); }
+}
+function tochuu(on) {
+  try { if (on) localStorage.setItem(TOCHUU_KEY, "1"); else localStorage.removeItem(TOCHUU_KEY); } catch (e) {}
+}
+
+/* ---------- ID・トリップ・ひづけ ---------- */
+function fnv(str, seed) {
+  let h = (0x811c9dc5 ^ seed) >>> 0;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h;
+}
+const B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+function hashMoji(str, len) {
+  let out = "";
+  for (let i = 0; out.length < len; i++) {
+    let h = fnv(str + "#" + i, i * 2654435761);
+    for (let k = 0; k < 5 && out.length < len; k++) { out += B64[h & 63]; h >>>= 6; }
+  }
+  return out;
+}
+const YOUBI = "日月火水木金土";
+const p2 = (n) => String(n).padStart(2, "0");
+function hizuke(t) {
+  const d = new Date(t);
+  return `${d.getFullYear()}/${p2(d.getMonth() + 1)}/${p2(d.getDate())}(${YOUBI[d.getDay()]}) ` +
+    `${p2(d.getHours())}:${p2(d.getMinutes())}:${p2(d.getSeconds())}.${p2(Math.floor(d.getMilliseconds() / 10))}`;
+}
+function kyou() { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; }
+// IDは ひごとに かわる（2ちゃん ふう）。じぶんは さいごが i（iPhone）
+function jibunId() { return hashMoji(`me|${kyou()}|${store.tane}`, 8) + "i"; }
+function aiId(idx) {
+  const j = JUUNIN[idx] || {};
+  return hashMoji(`ai${idx}|${j.namae || ""}|${kyou()}|${store.tane}`, 8) + (j.matsubi || "0");
+}
+// なまえ#ひみつ → なまえ ◆トリップ
+function namaeWoTsukuru(raw) {
+  raw = String(raw || "").trim();
+  if (!raw) return BOARD.nanashi;
+  const i = raw.search(/[#＃]/);
+  let n = raw, t = "";
+  if (i >= 0) {
+    n = raw.slice(0, i).trim();
+    t = " ◆" + hashMoji("trip|" + raw.slice(i + 1), 10).replace(/[+/]/g, ".");
+  }
+  n = n.replace(/◆/g, "◇").replace(/★/g, "☆");
+  return (n || BOARD.nanashi) + t;
+}
+
+/* ---------- スレと レス ---------- */
+function sureWoSagasu(key) { return store.threads.find((t) => t.key === key); }
+function atarashiiKey() {
+  let k = Math.floor(Date.now() / 1000);
+  while (store.threads.some((t) => t.key === String(k))) k++;
+  return String(k);
+}
+function kakeru(th) { return th.posts.length < BOARD.saidai_res; }
+function kakikomu(th, o) {
+  if (!kakeru(th)) return null;
+  const p = {
+    no: th.posts.length + 1,
+    namae: o.namae,
+    mail: o.mail || "",
+    toki: Date.now(),
+    id: o.id || "",
+    honbun: o.honbun,
+    ai: o.ai == null ? -1 : o.ai,
+    jibun: !!o.jibun,
+  };
+  th.posts.push(p);
+  if (!/^sage$/i.test(p.mail)) th.age = p.toki; // sage じゃ なければ スレを あげる
+  if (!kakeru(th)) {
+    th.posts.push({
+      no: th.posts.length + 1, namae: zenkaku(BOARD.saidai_res + 1), mail: "", toki: p.toki, id: "", ai: -2, owari: true,
+      honbun: `このスレッドは${zenkaku(BOARD.saidai_res)}を超えました。\nもう書けないので、新しいスレッドを立ててください。`,
+    });
+  }
+  hozon();
+  return p;
+}
+function sureWoTateru(title, namae, mail, honbun) {
+  const th = { key: atarashiiKey(), title, posts: [], age: Date.now() };
+  store.threads.push(th);
+  kakikomu(th, { namae, mail, honbun, id: jibunId(), jibun: true });
+  return th;
+}
+
+/* ---------- アンカー ---------- */
+function anchorNos(text) {
+  const out = [];
+  const re = /(?:>|＞){1,2}([0-9０-９]{1,4})(?:[-－‐]([0-9０-９]{1,4}))?/g;
+  let m;
+  while ((m = re.exec(String(text)))) {
+    const a = +hankaku(m[1]);
+    const b = m[2] ? +hankaku(m[2]) : a;
+    for (let n = Math.min(a, b); n <= Math.max(a, b) && out.length < 30; n++) out.push(n);
+  }
+  return out;
+}
+function honbunHtml(text) {
+  return esc(text)
+    .replace(/(?:&gt;|＞){1,2}([0-9０-９]{1,4})(?:[-－‐]([0-9０-９]{1,4}))?/g,
+      (m, a, b) => `<a class="anc" data-no="${hankaku(a)}${b ? "-" + hankaku(b) : ""}">${m}</a>`);
+}
+
+/* ---------- がめんを つくる ---------- */
+function resHtml(th, p, popup) {
+  const idAttr = popup ? "" : ` id="r${p.no}"`;
+  if (p.owari) {
+    return `<div class="res"${idAttr}><div class="rh">${p.no} ：<span class="na">${esc(p.namae)}</span>：Over ${BOARD.saidai_res} Thread</div>` +
+      `<div class="rb">${honbunHtml(p.honbun)}</div></div>`;
+  }
+  const omae = !p.jibun && anchorNos(p.honbun).some((n) => th.posts[n - 1] && th.posts[n - 1].jibun);
+  const cls = "res" + (p.jibun ? " jibun" : "") + (omae ? " omae" : "");
+  const mail = p.mail ? `<span class="ml-moji">[${esc(p.mail)}]</span>` : "";
+  const id = p.id ? ` <a class="uid" data-id="${esc(p.id)}">ID:${esc(p.id)}</a>` : "";
+  return `<div class="${cls}"${idAttr}><div class="rh"><a class="no" data-no="${p.no}">${p.no}</a> ：` +
+    `<span class="na${p.mail ? " ml" : ""}">${esc(p.namae)}</span>${mail}：${hizuke(p.toki)}${id}</div>` +
+    `<div class="rb">${honbunHtml(p.honbun)}</div></div>`;
+}
+
+function ichiranHtml() {
+  const list = store.threads.slice().sort((a, b) => b.age - a.age);
+  if (!list.length) return `<div class="chui" style="padding:8px 0">まだスレがありません。下から立ててね。</div>`;
+  return list.map((t, i) =>
+    `<a href="#t/${t.key}">${i + 1}: ${esc(t.title)} <span class="kazu">(${t.posts.length})</span></a>`).join("");
+}
+function topHtml() {
+  return `
+<div class="ita-title">${esc(BOARD.ita)}</div>
+<div class="ita-setsumei">${esc(BOARD.setsumei)}</div>
+<div class="ichiran" id="ichiran">${ichiranHtml()}</div>
+<form class="kakiwaku" id="tateForm" autocomplete="off">
+  <h3>新規スレッド作成</h3>
+  <input id="tTitle" maxlength="60" placeholder="タイトル">
+  <div class="yoko"><input id="tNamae" placeholder="名前" value="${esc(store.settei.namae)}"><input id="tMail" placeholder="E-mail（sage）" value="${esc(store.settei.mail)}"></div>
+  <textarea id="tHonbun" rows="4" placeholder="本文"></textarea>
+  <button class="btn ookii" type="submit">新規スレッド作成</button>
+</form>
+<div class="chui"><a href="#settei">⚙ 設定・AIモデル・バックアップ</a></div>`;
+}
+function sureHtml(th) {
+  const form = kakeru(th) ? `
+<form class="kakiwaku" id="kakiForm" autocomplete="off">
+  <div class="yoko"><input id="fNamae" placeholder="名前" value="${esc(store.settei.namae)}"><input id="fMail" placeholder="E-mail（sage）" value="${esc(store.settei.mail)}"></div>
+  <textarea id="fHonbun" rows="4" placeholder="本文"></textarea>
+  <div class="yoko"><button class="btn" type="submit">書き込む</button><button class="btn" type="button" id="aiTanomu">🤖 AIにレスさせる</button></div>
+</form>` : `<div class="kakiwaku chui">このスレッドにはもう書けません。</div>`;
+  return `
+<div class="pankuzu"><a href="#">■掲示板に戻る■</a>　<a id="sitaHe">▼最新レス</a></div>
+<h1 class="sure-title">${esc(th.title)}</h1>
+<div id="resList">${th.posts.map((p) => resHtml(th, p)).join("")}</div>
+<div id="kakikomichu" class="kakikomichu"></div>
+${form}
+<div class="sita-menu"><a href="#">■掲示板に戻る■</a>　<a id="sureKesu" class="kiken">このスレを消す</a></div>`;
+}
+function setteiHtml() {
+  const models = MODELS.map((m) => `
+<label class="model"><input type="radio" name="model" value="${esc(m.id)}"${m.id === store.settei.model ? " checked" : ""}>
+<div><b>${esc(m.namae)}</b>${store.dl.includes(m.id) ? '<span class="tag">ダウンロード済み</span>' : ""}
+<div class="memo">${esc(m.dl)}・${esc(m.memo)}</div></div></label>`).join("");
+  return `
+<div class="pankuzu"><a href="#">■掲示板に戻る■</a></div>
+<div class="settei">
+<section><h3>AIモデル（住人の頭脳）</h3>${models}
+  <div style="margin-top:8px"><button class="btn chiisai" type="button" id="yobinaosu">このモデルで呼びなおす</button></div>
+  <div class="chui">大きいほど賢いけど、重くて落ちやすくなります。落ちたら軽いモデルにしてね。</div></section>
+<section><h3>うごき</h3>
+  <label class="chk"><input type="checkbox" id="sJidouRes"${store.settei.jidou_res ? " checked" : ""}> 書き込んだらAIが自動でレスする</label>
+  <label class="chk"><input type="checkbox" id="sOkosu"${store.settei.okosu_jidou ? " checked" : ""}> 開いたらAI住人を自動で起こす（ダウンロード済みのとき）</label></section>
+<section><h3>バックアップ</h3>
+  <button class="btn chiisai" type="button" id="kakidasu">書き出し（ファイル保存）</button><button class="btn chiisai" type="button" id="yomikomu">読み込み</button>
+  <input type="file" id="yomikomiFile" class="kakushi" accept=".json,application/json">
+  <div class="chui">Safariは、しばらく開かないとデータを消すことがあります。ホーム画面に追加しておくと安心です。</div></section>
+<section><h3>おそうじ</h3>
+  <button class="btn chiisai kiken" type="button" id="modelKesu">選んでいるAIモデルのダウンロードを消す</button><br>
+  <button class="btn chiisai kiken" type="button" id="zenbuKesu">スレを全部消す</button></section>
+<section><h3>このAIについて</h3>
+  <div class="chui">AI住人はこの端末の中だけで動いています。書き込みが外に送られることはなく、利用料金もかかりません（最初にモデルをダウンロードするときだけ通信します）。</div></section>
+</div>`;
+}
+
+/* ---------- がめんの きりかえ ---------- */
+let genzai = { view: "top", key: null };
+let shinchaku = 0;
+
+function route() {
+  const h = decodeURIComponent(location.hash.replace(/^#/, ""));
+  popupWoTojiru();
+  shinchaku = 0;
+  if (h.indexOf("t/") === 0 && sureWoSagasu(h.slice(2))) genzai = { view: "sure", key: h.slice(2) };
+  else if (h === "settei") genzai = { view: "settei", key: null };
+  else genzai = { view: "top", key: null };
+  rendaa();
+  window.scrollTo(0, 0);
+}
+function rendaa() {
+  const main = $("#main");
+  if (genzai.view === "sure") {
+    const th = sureWoSagasu(genzai.key);
+    main.innerHTML = sureHtml(th);
+    sureNoIbento(th);
+  } else if (genzai.view === "settei") {
+    main.innerHTML = setteiHtml();
+    setteiNoIbento();
+  } else {
+    main.innerHTML = topHtml();
+    topNoIbento();
+  }
+  shinchakuHyouji();
+  hyoujiKoushin();
+}
+
+/* ---------- いちらん がめんの うごき ---------- */
+function topNoIbento() {
+  $("#tateForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const title = $("#tTitle").value.trim();
+    const honbun = $("#tHonbun").value.replace(/\s+$/, "");
+    if (!title) { toast("タイトルを入れてね"); return; }
+    if (!honbun.trim()) { toast("本文を入れてね"); return; }
+    store.settei.namae = $("#tNamae").value;
+    store.settei.mail = $("#tMail").value.trim();
+    const th = sureWoTateru(title, namaeWoTsukuru(store.settei.namae), store.settei.mail, honbun);
+    if (store.settei.jidou_res) aiNiTanomu(th.key, 1, randInt(AI_SETTEI.sure_tate_res[0], AI_SETTEI.sure_tate_res[1]));
+    location.hash = "#t/" + th.key;
+  });
+}
+
+/* ---------- スレ がめんの うごき ---------- */
+function sureNoIbento(th) {
+  const f = $("#kakiForm");
+  if (f) {
+    f.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const ta = $("#fHonbun");
+      const honbun = ta.value.replace(/\s+$/, "");
+      if (!honbun.trim()) { toast("本文がありません"); return; }
+      store.settei.namae = $("#fNamae").value;
+      store.settei.mail = $("#fMail").value.trim();
+      const p = kakikomu(th, { namae: namaeWoTsukuru(store.settei.namae), mail: store.settei.mail, honbun, id: jibunId(), jibun: true });
+      if (!p) return;
+      ta.value = "";
+      ta.blur(); // キーボードを とじる
+      if (!kakeru(th)) { rendaa(); sukuroruSita(false); return; }
+      resWoTsuika(th, p);
+      sukuroruSita(true);
+      if (store.settei.jidou_res) aiNiTanomu(th.key, p.no, randInt(AI_SETTEI.res_kazu[0], AI_SETTEI.res_kazu[1]));
+    });
+    $("#aiTanomu").addEventListener("click", () => {
+      const nokori = th.posts.filter((p) => !p.owari);
+      const last = nokori[nokori.length - 1];
+      aiNiTanomu(th.key, last ? last.no : 0, 1);
+      if (!engine) {
+        if (joutai === "nemuri" || joutai === "shippai") aiWoOkosu(true);
+        else if (joutai === "yobidashi") toast("AI住人が起きたらレスします");
+        else toast(joutaiMemo || "この端末ではAIが使えません");
+      }
+    });
+  }
+  $("#sitaHe").addEventListener("click", () => sukuroruSita(false));
+  $("#sureKesu").addEventListener("click", () => {
+    if (!confirm(`「${th.title}」を消しますか？\n（元に戻せません）`)) return;
+    store.threads = store.threads.filter((t) => t !== th);
+    for (let i = queue.length - 1; i >= 0; i--) if (queue[i].key === th.key) queue.splice(i, 1);
+    hozon();
+    location.hash = "#";
+  });
+}
+// あたらしい レスを したに たす
+function resWoTsuika(th, p) {
+  const list = $("#resList");
+  if (!list) return;
+  list.insertAdjacentHTML("beforeend", resHtml(th, p));
+  const el = list.lastElementChild;
+  if (el) el.classList.add("atarashii");
+}
+function sitaNiChikai() {
+  return window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 260;
+}
+function sukuroruSita(smooth) {
+  const el = $("#kakikomichu") || $("#resList");
+  if (!el) return;
+  el.scrollIntoView({ block: "center", behavior: smooth ? "smooth" : "auto" });
+}
+
+/* ---------- せってい がめんの うごき ---------- */
+function setteiNoIbento() {
+  document.querySelectorAll('input[name="model"]').forEach((r) => r.addEventListener("change", () => {
+    store.settei.model = r.value;
+    hozon();
+    if (engineModel && engineModel.id !== r.value) toast("「呼びなおす」を押すと、このモデルに変わります");
+  }));
+  $("#yobinaosu").addEventListener("click", async () => {
+    if (joutai === "yobidashi") { toast("いま呼び出し中です。終わってから押してね"); return; }
+    await aiWoNekasu();
+    aiWoOkosu(true);
+  });
+  $("#sJidouRes").addEventListener("change", (e) => { store.settei.jidou_res = e.target.checked; hozon(); });
+  $("#sOkosu").addEventListener("change", (e) => { store.settei.okosu_jidou = e.target.checked; hozon(); });
+  $("#kakidasu").addEventListener("click", kakidasu);
+  $("#yomikomu").addEventListener("click", () => $("#yomikomiFile").click());
+  $("#yomikomiFile").addEventListener("change", (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (file) yomikomuFile(file);
+    e.target.value = "";
+  });
+  $("#modelKesu").addEventListener("click", modelWoKesu);
+  $("#zenbuKesu").addEventListener("click", () => {
+    if (!confirm("スレを全部消しますか？\n（元に戻せません。心配ならさきに書き出しを）")) return;
+    store.threads = [];
+    queue.length = 0;
+    hozon();
+    toast("全部消しました");
+  });
+}
+function kakidasu() {
+  const data = JSON.stringify({ app: "harucha", v: 1, threads: store.threads });
+  const blob = new Blob([data], { type: "application/json" });
+  const a = document.createElement("a");
+  const d = new Date();
+  a.href = URL.createObjectURL(blob);
+  a.download = `harucha-${d.getFullYear()}${p2(d.getMonth() + 1)}${p2(d.getDate())}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+function yomikomuFile(file) {
+  const fr = new FileReader();
+  fr.onload = () => {
+    let data;
+    try { data = JSON.parse(String(fr.result)); } catch (e) { toast("読めないファイルでした"); return; }
+    const threads = data && Array.isArray(data.threads) ? data.threads : null;
+    if (!threads || !threads.every((t) => t && t.key && t.title && Array.isArray(t.posts))) { toast("ハルちゃんねるのファイルではないみたい"); return; }
+    if (!confirm(`${threads.length}個のスレを読み込みます。\n（同じスレは上書きされます）`)) return;
+    for (const t of threads) {
+      const i = store.threads.findIndex((x) => x.key === t.key);
+      if (i >= 0) store.threads[i] = t; else store.threads.push(t);
+    }
+    hozon();
+    toast("読み込みました");
+  };
+  fr.readAsText(file);
+}
+async function modelWoKesu() {
+  const m = erabareta();
+  if (!m) return;
+  if (joutai === "yobidashi") { toast("いま呼び出し中です。終わってから押してね"); return; }
+  if (!confirm(`「${m.namae}」のダウンロードデータを消しますか？\n（もう一度使うときは、またダウンロードします）`)) return;
+  try {
+    await webllmWoYomu();
+    if (engineModel && engineModel.id === m.id) await aiWoNekasu();
+    for (const id of [m.id, m.id_f32].filter(Boolean)) {
+      try { await webllm.deleteModelAllInfoInCache(id, appConfigWoTsukuru(m, id)); } catch (e) { console.warn(e); }
+    }
+    store.dl = store.dl.filter((x) => x !== m.id);
+    hozon();
+    if (genzai.view === "settei") rendaa();
+    toast("消しました");
+  } catch (e) {
+    toast("消せませんでした：" + errMoji(e));
+  }
+}
+
+/* ---------- ポップアップ（アンカー・ID）---------- */
+function popupWoTojiru() { document.querySelectorAll(".popup").forEach((d) => d.remove()); }
+function popupWoDasu(moto, html) {
+  const d = document.createElement("div");
+  d.className = "popup";
+  d.innerHTML = html;
+  document.body.appendChild(d);
+  const r = moto.getBoundingClientRect();
+  const vw = document.documentElement.clientWidth;
+  const w = d.offsetWidth, h = d.offsetHeight;
+  const x = Math.max(8, Math.min(r.left, vw - w - 8));
+  let y = r.bottom + 4;
+  if (y + h > window.innerHeight - 8 && r.top - h - 4 > 8) y = r.top - h - 4;
+  d.style.left = x + window.scrollX + "px";
+  d.style.top = y + window.scrollY + "px";
+}
+function ancPopup(a) {
+  const th = sureWoSagasu(genzai.key);
+  if (!th) return;
+  const [s, e] = String(a.dataset.no).split("-").map(Number);
+  const posts = [];
+  for (let n = s; n <= (e || s) && posts.length < 30; n++) if (th.posts[n - 1]) posts.push(th.posts[n - 1]);
+  popupWoDasu(a, posts.length ? posts.map((p) => resHtml(th, p, true)).join("") : `<div class="chui">そのレスはまだありません</div>`);
+}
+function idPopup(u) {
+  const th = sureWoSagasu(genzai.key);
+  if (!th) return;
+  const posts = th.posts.filter((p) => p.id === u.dataset.id);
+  popupWoDasu(u, `<div class="chui" style="margin-bottom:6px">ID:${esc(u.dataset.id)} の書き込み（${posts.length}件）</div>` +
+    posts.map((p) => resHtml(th, p, true)).join(""));
+}
+// ばんごうを タップしたら >>ばんごう を ほんぶんに いれる
+function anchorWoIreru(no) {
+  const ta = $("#fHonbun");
+  if (!ta) return;
+  const ire = ">>" + no + "\n";
+  ta.value = ta.value && !ta.value.endsWith("\n") ? ta.value + "\n" + ire : ta.value + ire;
+  ta.scrollIntoView({ block: "center", behavior: "smooth" });
+  toast(`>>${no} を本文に入れました`, 1500);
+}
+function clickWoSabaku(e) {
+  const t = e.target;
+  const a = t.closest(".anc");
+  if (a) { e.preventDefault(); ancPopup(a); return; }
+  const u = t.closest(".uid");
+  if (u) { e.preventDefault(); idPopup(u); return; }
+  const no = t.closest(".no");
+  if (no && !t.closest(".popup")) { e.preventDefault(); anchorWoIreru(no.dataset.no); return; }
+  if (t.closest("#okosuLink")) { e.preventDefault(); aiWoOkosu(true); return; }
+  if (!t.closest(".popup")) popupWoTojiru();
+}
+
+/* ---------- おしらせ ---------- */
+let toastTimer = 0;
+function toast(msg, ms) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.style.display = "block";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.style.display = "none"; }, ms || 2800);
+}
+function bar(pct) {
+  const b = $("#bar");
+  if (pct == null) { b.style.opacity = "0"; b.style.width = "0"; }
+  else { b.style.opacity = "1"; b.style.width = Math.max(2, Math.min(100, pct)) + "%"; }
+}
+function shinchakuHyouji() {
+  const b = $("#shinchaku");
+  if (shinchaku > 0 && genzai.view === "sure") { b.textContent = `↓ 新着レス ${shinchaku}件`; b.style.display = "block"; }
+  else b.style.display = "none";
+}
+
+/* ==================================================================
+   AI じゅうにん
+   ================================================================== */
+let webllm = null;       // AIの ぶひん（さいしょは よみこまない）
+let engine = null;       // うごいている AI
+let engineModel = null;  // うごいている モデル
+let joutai = "nemuri";   // nemuri（ねてる）/ yobidashi（よびだし中）/ okita（おきてる）/ shippai（エラー）/ mitaiou（つかえない）
+let joutaiMemo = "";
+let kakikomichu = null;  // いま かいている ひと { key, idx }
+const queue = [];        // AIに たのんだ しごと
+let hataraki = false;
+let yobidashiNo = 0;     // よびだしの ばんごう（とちゅうで やめた よびだしを みわける）
+
+function erabareta() { return MODELS.find((m) => m.id === store.settei.model) || MODELS[0]; }
+
+function joutaiWoKaeru(j, memo, pct) {
+  joutai = j;
+  joutaiMemo = memo || "";
+  bar(j === "yobidashi" ? (pct == null ? 2 : pct) : null);
+  hyoujiKoushin();
+}
+function hyoujiKoushin() {
+  const pill = $("#aiPill");
+  let t = "🤖 AI住人：ねてる";
+  if (joutai === "yobidashi") t = "🤖 " + (joutaiMemo || "呼び出し中…");
+  else if (joutai === "okita") t = kakikomichu ? "🤖 書き込み中…" : queue.length ? `🤖 起きてる（あと${queue.length}）` : "🤖 AI住人：起きてる";
+  else if (joutai === "shippai") t = "🤖 AI住人：エラー";
+  else if (joutai === "mitaiou") t = "🤖 この端末は未対応";
+  pill.textContent = t;
+  pill.className = "pill " + joutai;
+  kakikomichuHyouji();
+  const ichiran = $("#ichiran");
+  if (ichiran && genzai.view === "top") ichiran.innerHTML = ichiranHtml();
+}
+function kakikomichuHyouji() {
+  const el = $("#kakikomichu");
+  if (!el) return;
+  const kono = genzai.view === "sure" ? genzai.key : null;
+  if (kakikomichu && kakikomichu.key === kono) {
+    const j = JUUNIN[kakikomichu.idx] || {};
+    el.innerHTML = `${esc(j.namae || BOARD.nanashi)}（ID:${esc(aiId(kakikomichu.idx))}）が書き込み中<span class="ten"><span>.</span><span>.</span><span>.</span></span>`;
+  } else if (!engine && queue.some((q) => q.key === kono)) {
+    el.innerHTML = joutai === "yobidashi"
+      ? "AI住人が起きたらレスします…"
+      : (joutai === "mitaiou" ? esc(joutaiMemo) : `AI住人がねてます。<a id="okosuLink">タップで起こす</a>`);
+  } else el.innerHTML = "";
+}
+function pillWoOsu() {
+  if (joutai === "nemuri") aiWoOkosu(true);
+  else if (joutai === "shippai") { if (confirm((joutaiMemo || "エラーが起きました") + "\n\nもう一度AI住人を起こしますか？")) aiWoOkosu(true); }
+  else if (joutai === "yobidashi") toast(joutaiMemo || "呼び出し中…");
+  else if (joutai === "okita") toast(`${engineModel ? engineModel.namae : "AI"} が起きてます` + (queue.length ? `（あと${queue.length}レス）` : ""));
+  else toast(joutaiMemo);
+}
+
+/* ---------- AIの ぶひんを よみこむ ---------- */
+async function webllmWoYomu() {
+  if (!webllm) webllm = await import(AI_SETTEI.webllm_url);
+  return webllm;
+}
+function appConfigWoTsukuru(m, id) {
+  const moto = webllm.prebuiltAppConfig;
+  const cfg = Object.assign({}, moto);
+  if (AI_SETTEI.cache) cfg.cacheBackend = AI_SETTEI.cache;
+  if (AI_SETTEI.cache === "indexeddb") cfg.useIndexedDBCache = true;
+  if (m.hf) {
+    // リストに ない モデルは、おなじ かたちの モデルの ぶひんを かりる
+    const kari = moto.model_list.find((x) => x.model_id === m.lib_kari);
+    if (!kari) throw new Error("モデルの部品（" + m.lib_kari + "）が見つかりません");
+    cfg.model_list = moto.model_list.concat([{
+      model: m.hf,
+      model_id: id,
+      model_lib: kari.model_lib,
+      overrides: kari.overrides,
+      vram_required_MB: kari.vram_required_MB,
+      low_resource_required: false,
+    }]);
+  }
+  return cfg;
+}
+function shinkou(p) {
+  const pct = Math.round((p.progress || 0) * 100);
+  const txt = String(p.text || "");
+  const mb = txt.match(/(\d+)\s*MB\s*fetched/i);
+  let memo;
+  if (mb) memo = `ダウンロード中 ${pct}%（${mb[1]}MB）`;
+  else if (/loaded|loading/i.test(txt) && /cache/i.test(txt)) memo = `読み込み中 ${pct}%`;
+  else memo = `準備中 ${pct}%`;
+  joutaiWoKaeru("yobidashi", memo, pct);
+}
+
+/* ---------- AIを おこす・ねかす ---------- */
+async function aiWoOkosu(kakunin) {
+  if (engine || joutai === "yobidashi") return;
+  const m = erabareta();
+  if (!m) return;
+  if (!("gpu" in navigator)) {
+    joutaiWoKaeru("mitaiou", "このブラウザはWebGPUに未対応です（iPhoneはiOS 26以降が必要）。掲示板はふつうに使えます。");
+    toast(joutaiMemo, 5000);
+    return;
+  }
+  if (kakunin && !store.dl.includes(m.id)) {
+    const ok = confirm(`AI住人（${m.namae}）をダウンロードします。\n大きさ：${m.dl}\n\nWi-Fiでのダウンロードがおすすめです。\nダウンロード中は、この画面を開いたままにしてね。\n\nはじめますか？`);
+    if (!ok) return;
+  }
+  joutaiWoKaeru("yobidashi", "準備中…", 1);
+  const watashi = ++yobidashiNo;
+  tochuu(true);
+  try {
+    const adapter = await navigator.gpu.requestAdapter();
+    if (!adapter) throw new Error("GPUが見つかりません");
+    const f16 = !!(adapter.features && adapter.features.has("shader-f16"));
+    const id = !f16 && m.id_f32 ? m.id_f32 : m.id;
+    await webllmWoYomu();
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+    const e = await webllm.CreateMLCEngine(
+      id,
+      { appConfig: appConfigWoTsukuru(m, id), initProgressCallback: (pr) => { if (watashi === yobidashiNo) shinkou(pr); } },
+      { context_window_size: AI_SETTEI.context }
+    );
+    if (watashi !== yobidashiNo) { try { await e.unload(); } catch (x) {} return; } // とちゅうで やめた よびだし
+    engine = e;
+    engineModel = m;
+    if (!store.dl.includes(m.id)) store.dl.push(m.id);
+    hozon();
+    joutaiWoKaeru("okita");
+    toast("AI住人が起きました！");
+    if (genzai.view === "settei") rendaa();
+    ugokasu();
+  } catch (err) {
+    console.error(err);
+    if (watashi !== yobidashiNo) return;
+    engine = null;
+    engineModel = null;
+    joutaiWoKaeru("shippai", "呼び出しに失敗しました：" + errMoji(err));
+    toast(joutaiMemo, 6000);
+  } finally {
+    tochuu(false);
+  }
+}
+async function aiWoNekasu() {
+  yobidashiNo++;
+  const e = engine;
+  engine = null;
+  engineModel = null;
+  kakikomichu = null;
+  if (e && e.unload) { try { await e.unload(); } catch (err) { console.warn(err); } }
+  if (joutai !== "mitaiou") joutaiWoKaeru("nemuri");
+}
+
+/* ---------- AIに しごとを たのむ ---------- */
+// key: スレ   target: へんじする レスの ばんごう（0なら とくに なし）   kazu: なんレス かくか
+function aiNiTanomu(key, target, kazu) {
+  for (let i = 0; i < kazu; i++) queue.push({ key, target, saisho: i === 0 });
+  while (queue.length > 10) queue.shift(); // たまりすぎ ぼうし
+  hyoujiKoushin();
+  if (engine) ugokasu();
+}
+async function ugokasu() {
+  if (hataraki) return;
+  hataraki = true;
+  try {
+    while (queue.length && engine) {
+      await nemu(rand(AI_SETTEI.matsu[0], AI_SETTEI.matsu[1]) * 1000);
+      if (!engine || !queue.length) break;
+      const job = queue.shift();
+      const th = sureWoSagasu(job.key);
+      if (!th || !kakeru(th)) continue;
+      await hitotsuKaku(th, job);
+    }
+  } finally {
+    hataraki = false;
+    kakikomichu = null;
+    hyoujiKoushin();
+  }
+}
+
+/* ---------- だれが かくか ---------- */
+function juuninWoErabu(th) {
+  const saikin = th.posts.slice(-2).map((p) => p.ai);
+  const kouho = JUUNIN.map((j, i) => ({ i, w: Math.max(0, j.deru == null ? 1 : j.deru) * (saikin.includes(i) ? 0.15 : 1) }))
+    .filter((x) => x.w > 0);
+  if (!kouho.length) return 0;
+  let r = Math.random() * kouho.reduce((s, x) => s + x.w, 0);
+  for (const x of kouho) { r -= x.w; if (r <= 0) return x.i; }
+  return kouho[kouho.length - 1].i;
+}
+
+/* ---------- AIへの おねがいの ぶんしょう ---------- */
+function mijikaku(s, n) {
+  s = String(s).replace(/\s+/g, " ").trim();
+  return s.length > n ? s.slice(0, n) + "…" : s;
+}
+function onegaiBun(sure, resList, target, m) {
+  let s = `【スレタイ】${sure}\n【レス】\n` + resList.map(([no, t]) => `${no}：${t}`).join("\n") + "\n【おねがい】";
+  s += target ? `>>${target} に返事するレスを1つ書いて。本文だけ。` : "この流れに合うレスを1つ書いて。本文だけ。";
+  if (m.nothink) s += " /no_think";
+  return s;
+}
+function yomuResWoErabu(th, target, karui) {
+  const posts = th.posts.filter((p) => !p.owari);
+  const n = karui ? 3 : AI_SETTEI.yomu_res;
+  const map = new Map();
+  if (posts[0]) map.set(1, posts[0]);
+  for (const p of posts.slice(-n)) map.set(p.no, p);
+  if (target && posts[target - 1]) map.set(target, posts[target - 1]);
+  return [...map.values()].sort((a, b) => a.no - b.no);
+}
+function messagesWoTsukuru(th, jn, target, m, karui) {
+  const sys = [
+    `あなたは匿名掲示板「${BOARD.namae}」に書きこむ住人。`,
+    `キャラ：${jn.seikaku || "ふつうの住人"}`,
+    jn.kuchou ? `口調の例：${jn.kuchou}` : "",
+    "ルール：",
+    "・2ちゃんねるっぽい、くだけたタメ口で書く（敬語はつかわない）",
+    "・1〜2行の短いレスを1つだけ書く",
+    "・本文だけを書く。番号や名前や説明は書かない",
+    "・日本語だけで書く",
+  ].filter(Boolean).join("\n");
+  const msgs = [];
+  let sysMada = !!m.system_nashi; // システムが つかえない モデルは さいしょの おねがいに まぜる
+  if (!m.system_nashi) msgs.push({ role: "system", content: sys });
+  for (const o of OTEHON) {
+    let u = onegaiBun(o.sure, o.res.map((t, i) => [i + 1, t]), o.ban, m);
+    if (sysMada) { u = sys + "\n\n" + u; sysMada = false; }
+    msgs.push({ role: "user", content: u });
+    msgs.push({ role: "assistant", content: o.kotae });
+  }
+  // ながい レスが おおい ときは 1レスあたりを みじかく する
+  const erabu = yomuResWoErabu(th, target, karui);
+  const hitori = Math.min(karui ? 60 : 110, Math.max(30, Math.floor((karui ? 300 : AI_SETTEI.yomu_moji) / Math.max(1, erabu.length))));
+  const list = erabu.map((p) => [p.no, mijikaku(p.honbun, hitori)]);
+  let u = onegaiBun(th.title, list, target, m);
+  if (sysMada) u = sys + "\n\n" + u;
+  msgs.push({ role: "user", content: u });
+  return msgs;
+}
+
+/* ---------- AIの へんじを きれいに する ---------- */
+const CHUUGOKUGO = /[们这说吗个你吧呢啊很觉样么哈对时为发现过东车门问间还给让]/;
+const AI_KUSAI = /(AIとして|ＡＩとして|アシスタント|言語モデル|申し訳ありません|申し訳ございません|以下が|以下は|承知しました|かしこまりました|お手伝い)/;
+function kireiNi(t, th) {
+  t = String(t || "")
+    .replace(/<think>[\s\S]*?<\/think>/gi, "")
+    .replace(/<think>[\s\S]*$/i, "")
+    .replace(/<\/?think>/gi, "")
+    .replace(/\/no_think/g, "")
+    .replace(/\r/g, "");
+  const gyou = [];
+  for (let line of t.split("\n")) {
+    line = line.trim();
+    if (!line) continue;
+    // つぎの レスを かきはじめたら そこで とめる
+    if (gyou.length && (/^\d{1,4}\s*[：:]/.test(line) || /^【/.test(line))) break;
+    line = line
+      .replace(/^【[^】]*】\s*/, "")
+      .replace(/^(本文|レス|返事|返信|回答)\s*[：:]\s*/, "")
+      .replace(/^\d{1,4}\s*[：:]\s*/, "")
+      .replace(/^名無し[^：:\n]{0,20}[：:]\s*/, "");
+    if (!gyou.length) line = line.replace(/^(?:>|＞){1,2}\s*[0-9０-９]+\s*/, ""); // アンカーは あとで つける
+    line = line.replace(/^[「『“"]+/, "").replace(/[」』”"]+$/, "").trim();
+    if (line) gyou.push(line);
+    if (gyou.length >= AI_SETTEI.max_gyou) break;
+  }
+  t = gyou.join("\n").trim();
+  if (t.length > AI_SETTEI.max_moji) t = t.slice(0, AI_SETTEI.max_moji);
+  // つかえない へんじは すてる
+  if (!t) return "";
+  if (CHUUGOKUGO.test(t)) return "";
+  if (t.length > 6 && !/[ぁ-んァ-ヶｦ-ﾟ]/.test(t)) return ""; // かなが ない ＝ にほんごじゃ ない かも
+  if (AI_KUSAI.test(t)) return "";
+  const kore = t.replace(/\s/g, "");
+  const kaburi = th.posts.slice(-15).some((p) =>
+    String(p.honbun).replace(/^(?:>|＞){1,2}[0-9０-９]+\s*/, "").replace(/\s/g, "") === kore);
+  if (kaburi) return "";
+  return t;
+}
+
+/* ---------- 1レス かく ---------- */
+async function aiNiKakaseru(msgs, temp, m) {
+  const req = {
+    messages: msgs,
+    temperature: Math.min(1.3, temp),
+    top_p: AI_SETTEI.top_p,
+    max_tokens: AI_SETTEI.max_tokens,
+    frequency_penalty: AI_SETTEI.frequency_penalty,
+    presence_penalty: AI_SETTEI.presence_penalty,
+  };
+  if (m.nothink) req.extra_body = { enable_thinking: false };
+  tochuu(true);
+  try {
+    const r = await engine.chat.completions.create(req);
+    return (r && r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content) || "";
+  } finally {
+    tochuu(false);
+  }
+}
+async function hitotsuKaku(th, job) {
+  const m = engineModel;
+  const idx = juuninWoErabu(th);
+  const jn = JUUNIN[idx] || {};
+  let target = job.target;
+  if (!job.saisho) {
+    // 2レスめ からは、さいごの レスに からんだり、ひとりごとを いったり
+    const last = th.posts[th.posts.length - 1];
+    const r = Math.random();
+    if (r < 0.45 && last) target = last.no;
+    else if (r < 0.6) target = 0;
+  }
+  kakikomichu = { key: th.key, idx };
+  hyoujiKoushin();
+  let honbun = "";
+  let karui = false;
+  for (let k = 0; k < 3 && !honbun && engine; k++) {
+    let out = "";
+    try {
+      out = await aiNiKakaseru(messagesWoTsukuru(th, jn, target, m, karui), AI_SETTEI.temperature + k * 0.1, m);
+    } catch (err) {
+      const msg = errMoji(err);
+      console.warn(err);
+      if (!karui && /context|window|exceed/i.test(msg)) { karui = true; continue; } // ながすぎ → みじかくして もういちど
+      if (/lost|destroy|device|memory|OOM/i.test(msg)) {
+        await aiWoNekasu();
+        joutaiWoKaeru("shippai", "AIが止まりました：" + msg);
+      }
+      break;
+    }
+    honbun = kireiNi(out, th);
+  }
+  kakikomichu = null;
+  if (!honbun || !kakeru(th)) { hyoujiKoushin(); return; }
+  if (target && Math.random() < AI_SETTEI.anchor) honbun = ">>" + target + "\n" + honbun;
+  if (KAOMOJI.length && Math.random() < AI_SETTEI.kaomoji) honbun += " " + pick(KAOMOJI);
+  const p = kakikomu(th, {
+    namae: jn.namae || BOARD.nanashi,
+    mail: Math.random() < (jn.sage || 0) ? "sage" : "",
+    honbun,
+    id: aiId(idx),
+    ai: idx,
+  });
+  if (p) resGaKita(th, p);
+}
+function resGaKita(th, p) {
+  if (genzai.view === "sure" && genzai.key === th.key) {
+    if (!kakeru(th)) { rendaa(); return; }
+    const sita = sitaNiChikai();
+    resWoTsuika(th, p);
+    kakikomichuHyouji();
+    if (sita) sukuroruSita(true);
+    else { shinchaku++; shinchakuHyouji(); }
+  } else if (anchorNos(p.honbun).some((n) => th.posts[n - 1] && th.posts[n - 1].jibun)) {
+    toast(`「${th.title}」であなたにレスがつきました`);
+  }
+  hyoujiKoushin();
+}
+
+/* ==================================================================
+   はじまり
+   ================================================================== */
+function hajime() {
+  $("#logo").textContent = BOARD.namae;
+  document.title = BOARD.namae;
+  if (!store.threads.length && !store.hajimeta) {
+    const th = { key: atarashiiKey(), title: HAJIME_NO_SURE.title, posts: [], age: Date.now() };
+    store.threads.push(th);
+    kakikomu(th, { namae: BOARD.nanashi, honbun: HAJIME_NO_SURE.honbun, id: hashMoji("kanri|" + store.tane, 8) + "0" });
+  }
+  store.hajimeta = true;
+  hozon();
+
+  $("#aiPill").addEventListener("click", pillWoOsu);
+  $("#shinchaku").addEventListener("click", () => { shinchaku = 0; shinchakuHyouji(); sukuroruSita(true); });
+  document.addEventListener("click", clickWoSabaku);
+  window.addEventListener("hashchange", route);
+  window.addEventListener("scroll", () => {
+    if (shinchaku && sitaNiChikai()) { shinchaku = 0; shinchakuHyouji(); }
+  }, { passive: true });
+
+  // まえに AIが とちゅうで とまったか（おちた かも）
+  let tochuuDatta = false;
+  try { tochuuDatta = !!localStorage.getItem(TOCHUU_KEY); } catch (e) {}
+  tochuu(false);
+
+  route();
+
+  if (!("gpu" in navigator)) {
+    joutaiWoKaeru("mitaiou", "このブラウザはWebGPUに未対応です（iPhoneはiOS 26以降が必要）。掲示板はふつうに使えます。");
+  } else if (tochuuDatta) {
+    joutaiWoKaeru("shippai", "前回、AIが途中で止まったみたいです（メモリ不足かも）。なので自動では起こしませんでした。重いときは設定で軽いモデルにしてね。");
+  } else if (store.settei.okosu_jidou && store.dl.includes(store.settei.model)) {
+    setTimeout(() => aiWoOkosu(false), 500);
+  }
+}
+hajime();
+})();
+</script>
+</body>
+</html>
